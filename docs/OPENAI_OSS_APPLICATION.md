@@ -10,7 +10,7 @@ Universal Computer Use Plugin
 
 ## Repository
 
-TODO: add GitHub repository URL after publishing.
+https://github.com/wangtao3958-lgtm/universal-computer-use-plugin
 
 ## Short Description
 
