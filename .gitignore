@@ -1,0 +1,31 @@
+node_modules/
+build/
+dist/
+.DS_Store
+
+# Local runtime data
+app-index/apps.json
+app-index/index-meta.json
+app-index/aliases.user.json
+*.log
+*.tmp
+
+# Native build outputs and app bundles
+native/macos-helper/WorkBuddyComputerUseHelper
+native/macos-helper/WorkBuddyComputerUseHelper-swift
+native/macos-helper/WorkBuddyComputerUseHelper.app/
+native/macos-helper/WorkBuddyComputerUseHelper.app.bak/
+native/macos-helper/.build/
+
+# Screenshots, OCR artifacts, and local reports
+*.png
+*.jpg
+*.jpeg
+*.tsv
+*.tar.gz
+crash-*.txt
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example

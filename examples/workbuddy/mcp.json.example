@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "computer-use": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/universal-computer-use-plugin/mcp-server/build/index.js"
+      ],
+      "env": {
+        "COMPUTER_USE_HELPER_PATH": "/absolute/path/to/WorkBuddyComputerUseHelper",
+        "COMPUTER_USE_INDEX_DIR": "/Users/you/.universal-computer-use/app-index"
+      },
+      "disabled": false
+    }
+  }
+}
